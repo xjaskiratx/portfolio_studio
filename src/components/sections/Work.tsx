@@ -19,6 +19,21 @@ function cn(...inputs: ClassValue[]) {
 
 const projects = [
   {
+    id: "blw",
+    title: "bottomlinewrites",
+    cat: "Editorial & Essays",
+    desc: "Slow-reading sanctuary and botanical editorial platform featuring masked typography transitions and secret author studios.",
+    year: "2026",
+    type: "dev",
+    size: "large",
+    bg: "bg-blw",
+    glow: "g-blw",
+    image: "/images/bottomlinewrites.webp",
+    width: 1200,
+    height: 630,
+    url: "https://bottomlinewrites.vercel.app"
+  },
+  {
     id: "drkarambir",
     title: "Dr. Karambir Gill",
     cat: "Medical Portfolio",
@@ -148,7 +163,8 @@ const bgs: Record<string, string> = {
   "bg-special": "radial-gradient(ellipse at 50% 30%, #130820, #060608 80%)",
   "bg-buh": "radial-gradient(ellipse at 50% 50%, #18120c, #050508 85%)",
   "bg-vye": "radial-gradient(ellipse at 50% 50%, #0d081f, #050508 85%)",
-  "bg-drg": "radial-gradient(ellipse at 50% 50%, #1a0e24, #060608 85%)"
+  "bg-drg": "radial-gradient(ellipse at 50% 50%, #1a0e24, #060608 85%)",
+  "bg-blw": "radial-gradient(ellipse at 50% 50%, #0d261a, #040806 85%)"
 };
 
 const glows: Record<string, string> = {
@@ -160,7 +176,8 @@ const glows: Record<string, string> = {
   "g-special": "radial-gradient(ellipse at 50% 100%, rgba(200,80,255,0.11), transparent 70%)",
   "g-buh": "radial-gradient(ellipse at 50% 100%, rgba(245, 230, 200, 0.12), transparent 70%)",
   "g-vye": "radial-gradient(ellipse at 50% 100%, rgba(130, 100, 255, 0.12), transparent 70%)",
-  "g-drg": "radial-gradient(ellipse at 50% 100%, rgba(180,110,240,0.12), transparent 70%)"
+  "g-drg": "radial-gradient(ellipse at 50% 100%, rgba(180,110,240,0.12), transparent 70%)",
+  "g-blw": "radial-gradient(ellipse at 50% 100%, rgba(76, 175, 125, 0.14), transparent 70%)"
 };
 
 function ProjectCard({ project }: { project: Project }) {
