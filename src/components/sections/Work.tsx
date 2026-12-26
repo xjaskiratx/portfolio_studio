@@ -19,49 +19,35 @@ function cn(...inputs: ClassValue[]) {
 
 const projects = [
   {
-    id: "blw",
-    title: "bottomlinewrites",
-    cat: "Editorial & Essays",
-    desc: "Slow-reading sanctuary and botanical editorial platform featuring masked typography transitions and secret author studios.",
+    id: "crossmedia",
+    title: "Cross Media Networks",
+    cat: "Music & Media",
+    eyebrow: "Work in Progress",
+    desc: "All-in-one artist platform for global music distribution, creator promotion, rights, and live bookings.",
     year: "2026",
     type: "dev",
     size: "large",
-    bg: "bg-blw",
-    glow: "g-blw",
-    image: "/images/bottomlinewrites.webp",
+    bg: "bg4",
+    glow: "g4",
+    image: "/images/crossmedia.webp",
     width: 1200,
     height: 630,
-    url: "https://bottomlinewrites.vercel.app"
+    url: "https://cmn-demo-final.vercel.app"
   },
   {
-    id: "drkarambir",
-    title: "Dr. Karambir Gill",
-    cat: "Medical Portfolio",
-    desc: "High-performance medical portal and professional portfolio for a specialist pediatrician, featuring custom booking workflows and publication indexing.",
-    year: "2026",
-    type: "dev",
-    size: "small",
-    bg: "bg-drg",
-    glow: "g-drg",
-    image: "/images/drkarambir.webp",
-    width: 1024,
-    height: 1024,
-    url: "https://vercel-demo-one-app.vercel.app"
-  },
-  {
-    id: "thecakedrama",
-    title: "The Cake Drama",
-    cat: "Artisanal Bakery",
-    desc: "Premium digital experience for a local bakery, blending sweet aesthetics with high-performance ordering.",
+    id: "chamanknit",
+    title: "Chaman Knit",
+    cat: "Knitwear Wholesale",
+    desc: "Wholesale knitwear platform for a Ludhiana manufacturer with WhatsApp catalogue and bulk order workflows.",
     year: "2026",
     type: "dev",
     size: "large",
     bg: "bg2",
     glow: "g2",
-    image: "/images/thecakedrama.webp",
+    image: "/images/chamanknit.jpg",
     width: 1200,
     height: 630,
-    url: "https://thecakedrama.vercel.app"
+    url: "https://chamanknit.com"
   },
   {
     id: "cfc",
@@ -94,6 +80,51 @@ const projects = [
     url: "https://saphireastro.in"
   },
   {
+    id: "drkarambir",
+    title: "Dr. Karambir Gill",
+    cat: "Medical Portfolio",
+    desc: "High-performance medical portal and professional portfolio for a specialist pediatrician, featuring custom booking workflows and publication indexing.",
+    year: "2026",
+    type: "dev",
+    size: "small",
+    bg: "bg-drg",
+    glow: "g-drg",
+    image: "/images/drkarambir.webp",
+    width: 1024,
+    height: 1024,
+    url: "https://vercel-demo-one-app.vercel.app"
+  },
+  {
+    id: "blw",
+    title: "bottomlinewrites",
+    cat: "Editorial & Essays",
+    desc: "Slow-reading sanctuary and botanical editorial platform featuring masked typography transitions and secret author studios.",
+    year: "2026",
+    type: "dev",
+    size: "large",
+    bg: "bg-blw",
+    glow: "g-blw",
+    image: "/images/bottomlinewrites.webp",
+    width: 1200,
+    height: 630,
+    url: "https://bottomlinewrites.vercel.app"
+  },
+  {
+    id: "thecakedrama",
+    title: "The Cake Drama",
+    cat: "Artisanal Bakery",
+    desc: "Premium digital experience for a local bakery, blending sweet aesthetics with high-performance ordering.",
+    year: "2026",
+    type: "dev",
+    size: "large",
+    bg: "bg2",
+    glow: "g2",
+    image: "/images/thecakedrama.webp",
+    width: 1200,
+    height: 630,
+    url: "https://thecakedrama.vercel.app"
+  },
+  {
     id: "pawmatch",
     title: "PawMatch",
     cat: "Social Club",
@@ -107,36 +138,6 @@ const projects = [
     width: 2880,
     height: 1640,
     url: "https://pawmatch-club.vercel.app"
-  },
-  {
-    id: "chamanknit",
-    title: "Chaman Knit",
-    cat: "Knitwear Wholesale",
-    desc: "Wholesale knitwear platform for a Ludhiana manufacturer with WhatsApp catalogue and bulk order workflows.",
-    year: "2026",
-    type: "dev",
-    size: "large",
-    bg: "bg2",
-    glow: "g2",
-    image: "/images/chamanknit.jpg",
-    width: 1200,
-    height: 630,
-    url: "https://ck-final-demo.vercel.app"
-  },
-  {
-    id: "crossmedia",
-    title: "Cross Media Networks",
-    cat: "Music & Media",
-    desc: "All-in-one artist platform for global music distribution, creator promotion, rights, and live bookings.",
-    year: "2026",
-    type: "dev",
-    size: "large",
-    bg: "bg4",
-    glow: "g4",
-    image: "/images/crossmedia.webp",
-    width: 1200,
-    height: 630,
-    url: "https://cmn-demo-final.vercel.app"
   }
 ];
 
@@ -154,6 +155,7 @@ interface Project {
   width: number;
   height: number;
   url?: string;
+  eyebrow?: string;
 }
 
 const bgs: Record<string, string> = {
@@ -241,6 +243,12 @@ function ProjectCard({ project }: { project: Project }) {
       </div>
 
       <div className="absolute inset-0 bg-gradient-to-t from-bg/98 via-transparent to-transparent flex flex-col justify-end p-8 md:p-10 lg:p-12">
+        {project.eyebrow && (
+          <span className="inline-flex items-center gap-1.5 self-start px-3 py-1 rounded-full border border-lime/40 bg-lime/10 text-lime font-mono text-[11px] tracking-[0.2em] uppercase font-bold mb-3">
+            <span className="w-1.5 h-1.5 rounded-full bg-lime animate-pulse" />
+            {project.eyebrow}
+          </span>
+        )}
         <h2 className="font-display font-black text-3xl md:text-[40px] uppercase leading-tight mb-3 group-hover:text-lime transition-colors duration-500">
           <ScrambleText text={project.title} trigger={isHovered} />
         </h2>
