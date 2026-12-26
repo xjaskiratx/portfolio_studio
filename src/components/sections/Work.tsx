@@ -79,20 +79,6 @@ const projects = [
     url: "https://cfc-fasteners.vercel.app"
   },
   {
-    id: "buh",
-    title: "Between Us, Honestly",
-    cat: "Social Platform",
-    desc: "An online safe space for individuals to connect &\n feel heard amidst the chaos around them.",
-    year: "2026",
-    type: "design",
-    size: "small",
-    bg: "bg-buh",
-    glow: "g-buh",
-    image: "/images/buh.webp",
-    width: 948,
-    height: 948
-  },
-  {
     id: "saphire",
     title: "Saphire Astro",
     cat: "Astrology & Wellness",
@@ -108,20 +94,6 @@ const projects = [
     url: "https://saphireastro.in"
   },
   {
-    id: "vye",
-    title: "Vibe Your Event",
-    cat: "Event Branding",
-    desc: "Event experience design preserving core values and branding for high-energy social gatherings.",
-    year: "2026",
-    type: "design",
-    size: "small",
-    bg: "bg-vye",
-    glow: "g-vye",
-    image: "/images/vye.webp",
-    width: 1100,
-    height: 1000
-  },
-  {
     id: "pawmatch",
     title: "PawMatch",
     cat: "Social Club",
@@ -135,6 +107,36 @@ const projects = [
     width: 2880,
     height: 1640,
     url: "https://pawmatch-club.vercel.app"
+  },
+  {
+    id: "chamanknit",
+    title: "Chaman Knit",
+    cat: "Knitwear Wholesale",
+    desc: "Wholesale knitwear platform for a Ludhiana manufacturer with WhatsApp catalogue and bulk order workflows.",
+    year: "2026",
+    type: "dev",
+    size: "large",
+    bg: "bg2",
+    glow: "g2",
+    image: "/images/chamanknit.jpg",
+    width: 1200,
+    height: 630,
+    url: "https://ck-final-demo.vercel.app"
+  },
+  {
+    id: "crossmedia",
+    title: "Cross Media Networks",
+    cat: "Music & Media",
+    desc: "All-in-one artist platform for global music distribution, creator promotion, rights, and live bookings.",
+    year: "2026",
+    type: "dev",
+    size: "large",
+    bg: "bg4",
+    glow: "g4",
+    image: "/images/crossmedia.webp",
+    width: 1200,
+    height: 630,
+    url: "https://cmn-demo-final.vercel.app"
   }
 ];
 
